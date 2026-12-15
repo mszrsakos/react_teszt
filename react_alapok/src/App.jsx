@@ -1,50 +1,142 @@
-export default function App(){
+import './App.css'
+
+
+function Product({name, cpu, gpu, ram, storage}){
   return(
-    <main>
-      <Header/>
-      <StudentList/>
-      <Footer/>
-    </main>
+    <div className='products'>
+      
+      <b><h2>Name:</h2> 
+      <p>{name}</p></b>
+      <b><h2>CPU:</h2></b>
+      <b><p>{cpu}</p></b>
+      <b><h2>GPU:</h2></b>
+      <b><p>{gpu}</p></b>
+      <b><h2>RAM:</h2></b>
+      <b><p>{ram}</p></b>
+      <b><h2>Storage:</h2></b>
+      <b><p>{storage}</p></b>
+
+    </div>
+
+  )
+
+}
+
+  
+
+
+export default function ProductList(){
+  return(
+    <div>
+      <Product
+        name="bika"
+        cpu="r5 5600"
+        gpu="txi 1292"
+        ram="123tb"
+        storage="1230pb"
+      />
+      <Product
+        name="kutya"
+        cpu="i5 2400"
+        gpu="rtx 5090"
+        ram="42gb"
+        storage="120tb"
+      />
+      <Product
+        name="prec frec"
+        cpu="r7 7800x"
+        gpu="gtx 260"
+        ram="21gb"
+        storage="120tb"
+      />
+    </div>
   )
 }
 
-function StudentList(){
-  return(
-  <>
-    <StudentCard/>
-    <StudentCard/>
-    <StudentCard/>
-  </>
-  )
-}
 
-function Header(){
-  return(
-    <>
-      <h1>Tanulói kurzuskatalógus</h1>
-      <hr />
-    </>
-  )
-}
 
-function StudentCard(){
-  return(
-    <>
-      <h1>Ákos</h1>
-      <p>Informatika</p>
-      <p>React</p>
-    </>
-    
-  )
-}
 
-function Footer(){
-  return(
-    <>
-      <footer>2026 Frontend</footer>
-    </>
-  )
-}
+
+
+// function Student({name, className, profession}){
+//   return(
+//     <>
+//       <h2>{name}</h2>
+//       <h3>{className}</h3>
+//       <p>{profession}</p>
+//     </>
+
+//   )
+
+// }
+
+  
+
+
+// export default function StudentList(){
+//   return(
+//     <div>
+//       <Student
+//         name="Kiss Péter"
+//         className="13.A"
+//         profession="hivatasos c"
+//       />
+//       <Student
+//         name="kegyec ferec"
+//         className="2.C"
+//         profession="perec"
+//       />
+//       <Student
+//         name="prec frec"
+//         className="2.A"
+//         profession="reccs"
+//       />
+//     </div>
+//   )
+// }
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+// import Header from './components/Header'
+// import StudentList from './components/StudentList'
+// import Footer from './components/Footer'
+
+
+// export default function App(){
+//   return(
+//     <main>
+//       <Header/>
+//       <StudentList/>
+//       <Footer/>
+//     </main>
+//   )
+// }
+
+
+
+
+
+
+
+
 
 
 
