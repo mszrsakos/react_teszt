@@ -25,7 +25,7 @@ function StudentCard({ name }) {
 }
 ---------------------------------
 megoldás:
-function StudentcCard({name}){
+function StudentCard({name}){
     counter++
     return(
         <div>
